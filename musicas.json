@@ -1,0 +1,340 @@
+[
+  {
+    "id": 3,
+    "titulo": "Pra você acreditar",
+    "artista": "Ferrugem - 2018",
+    "letra": [
+      {
+        "tempo": 14.0,
+        "texto": "Pensa que eu não reparei"
+      },
+      {
+        "tempo": 16.0,
+        "texto": "Que você passou em claro a madrugada inteira?"
+      },
+      {
+        "tempo": 21.0,
+        "texto": "Quase nem te reconheço"
+      },
+      {
+        "tempo": 23.0,
+        "texto": "Revirando do avesso a minha carteira"
+      },
+      {
+        "tempo": 28.0,
+        "texto": "Procurando em minhas coisas"
+      },
+      {
+        "tempo": 30.0,
+        "texto": "Algo que alimente esse ciúme sem sentido"
+      },
+      {
+        "tempo": 34.0,
+        "texto": "E eu observando tudo"
+      },
+      {
+        "tempo": 37.0,
+        "texto": "E morrendo de vontade de dormir contigo"
+      },
+      {
+        "tempo": 41.0,
+        "texto": "O que eu tenho que provar pra você acreditar?"
+      },
+      {
+        "tempo": 48.0,
+        "texto": "Nada aconteceu, meu amor é teu"
+      },
+      {
+        "tempo": 51.0,
+        "texto": "Sem você acho que nem existiria eu"
+      },
+      {
+        "tempo": 54.0,
+        "texto": "Olha bem no meu olhar, você vai notar enfim"
+      },
+      {
+        "tempo": 61.0,
+        "texto": "Que dentro de mim, o amor se fez"
+      },
+      {
+        "tempo": 64.0,
+        "texto": "Desde o dia em que eu te vi pela primeira vez"
+      },
+      {
+        "tempo": 68.0,
+        "texto": "O que eu não faria pra esse amor vencer?"
+      },
+      {
+        "tempo": 71.0,
+        "texto": "Que louco eu seria de perder você?"
+      },
+      {
+        "tempo": 74.0,
+        "texto": "Sem o teu carinho eu não sou ninguém"
+      },
+      {
+        "tempo": 78.0,
+        "texto": "Você me faz tão bem, você me faz tão bem"
+      },
+      {
+        "tempo": 80.0,
+        "texto": "O que eu não faria pra esse amor vencer?"
+      },
+      {
+        "tempo": 84.0,
+        "texto": "Que louco eu seria de perder você?"
+      },
+      {
+        "tempo": 87.0,
+        "texto": "Sem o seu carinho eu não sou ninguém"
+      },
+      {
+        "tempo": 90.0,
+        "texto": "Você me faz tão bem, você me faz tão bem"
+      },
+      {
+        "tempo": 99.0,
+        "texto": "O que eu tenho que provar pra você acreditar?"
+      },
+      {
+        "tempo": 107.0,
+        "texto": "Nada aconteceu, meu amor é teu"
+      },
+      {
+        "tempo": 110.0,
+        "texto": "Sem você acho que nem existiria eu"
+      },
+      {
+        "tempo": 113.0,
+        "texto": "Olha bem no meu olhar, você vai notar enfim"
+      },
+      {
+        "tempo": 120.0,
+        "texto": "Que dentro de mim, o amor se fez"
+      },
+      {
+        "tempo": 123.0,
+        "texto": "Desde o dia em que eu te vi pela primeira vez"
+      },
+      {
+        "tempo": 126.0,
+        "texto": "O que eu não faria pra esse amor vencer?"
+      },
+      {
+        "tempo": 130.0,
+        "texto": "Que louco eu seria de perder você?"
+      },
+      {
+        "tempo": 133.0,
+        "texto": "Sem o seu carinho eu não sou ninguém"
+      },
+      {
+        "tempo": 137.0,
+        "texto": "Você me faz tão bem, você me faz tão bem"
+      },
+      {
+        "tempo": 140.0,
+        "texto": "O que eu não faria pra esse amor vencer?"
+      },
+      {
+        "tempo": 143.0,
+        "texto": "Que louco eu seria de perder você?"
+      },
+      {
+        "tempo": 146.0,
+        "texto": "Sem o seu carinho eu não sou ninguém"
+      },
+      {
+        "tempo": 150.0,
+        "texto": "Você me faz tão bem, você me faz tão bem"
+      },
+      {
+        "tempo": 153.0,
+        "texto": "O que eu não faria pra esse amor vencer?"
+      },
+      {
+        "tempo": 156.0,
+        "texto": "Que louco eu seria de perder você?"
+      },
+      {
+        "tempo": 159.0,
+        "texto": "Sem o seu carinho eu não sou ninguém"
+      },
+      {
+        "tempo": 163.0,
+        "texto": "Você me faz tão bem, você me faz tão bem"
+      },
+      {
+        "tempo": 165.0,
+        "texto": "O que eu não faria pra esse amor vencer?"
+      },
+      {
+        "tempo": 169.0,
+        "texto": "Que louco eu seria de perder você?"
+      },
+      {
+        "tempo": 173.0,
+        "texto": "Sem o seu carinho eu não sou ninguém"
+      },
+      {
+        "tempo": 176.0,
+        "texto": "Você me faz tão bem, você me faz tão bem"
+      }
+    ],
+    "audio_url": "/static/audio/PRA_VOCE_ACREDITAR_-_Ferrugem_KARAOKE_VERSION.mp3",
+    "acessos": 4
+  },
+  {
+    "id": 4,
+    "titulo": "Primeiros Erros ",
+    "artista": "Capital Inicial",
+    "letra": [
+      {
+        "tempo": 35.0,
+        "texto": "Meu caminho é cada manhã"
+      },
+      {
+        "tempo": 39.0,
+        "texto": "Não procure saber onde vou"
+      },
+      {
+        "tempo": 43.0,
+        "texto": "Meu destino não é de ninguém"
+      },
+      {
+        "tempo": 47.0,
+        "texto": "Eu não deixo os meus passos no chão"
+      },
+      {
+        "tempo": 51.0,
+        "texto": "Se você não entende, não vê"
+      },
+      {
+        "tempo": 55.0,
+        "texto": "Se não me vê, não entende"
+      },
+      {
+        "tempo": 59.0,
+        "texto": "Não procure saber onde estou"
+      },
+      {
+        "tempo": 63.0,
+        "texto": "Se o meu jeito te surpreende"
+      },
+      {
+        "tempo": 67.0,
+        "texto": "Se o meu corpo virasse sol"
+      },
+      {
+        "tempo": 71.0,
+        "texto": "Minha mente virasse sol"
+      },
+      {
+        "tempo": 81.0,
+        "texto": "Mas só chove e chove"
+      },
+      {
+        "tempo": 71.0,
+        "texto": "Chove e chove"
+      },
+      {
+        "tempo": 100.0,
+        "texto": "Se um dia eu pudesse ver"
+      },
+      {
+        "tempo": 103.0,
+        "texto": "Meu passado inteiro"
+      },
+      {
+        "tempo": 108.0,
+        "texto": "E fizesse parar de chover"
+      },
+      {
+        "tempo": 111.0,
+        "texto": "Nos primeiros erros, oh"
+      },
+      {
+        "tempo": 115.0,
+        "texto": "O meu corpo viraria sol"
+      },
+      {
+        "tempo": 119.0,
+        "texto": "Minha mente viraria..."
+      },
+      {
+        "tempo": 123.0,
+        "texto": "Mas só chove e chove"
+      },
+      {
+        "tempo": 128.0,
+        "texto": "Chove e chove"
+      },
+      {
+        "tempo": 148.0,
+        "texto": "Se um dia eu pudesse ver"
+      },
+      {
+        "tempo": 152.0,
+        "texto": "Meu passado inteiro"
+      },
+      {
+        "tempo": 155.0,
+        "texto": "E fizesse parar de chover"
+      },
+      {
+        "tempo": 160.0,
+        "texto": "Nos primeiros erros, oh"
+      },
+      {
+        "tempo": 164.0,
+        "texto": "O meu corpo viraria sol"
+      },
+      {
+        "tempo": 167.0,
+        "texto": "Minha mente viraria..."
+      },
+      {
+        "tempo": 172.0,
+        "texto": "Mas só chove e chove"
+      },
+      {
+        "tempo": 176.0,
+        "texto": "Chove e chove, oh"
+      },
+      {
+        "tempo": 188.0,
+        "texto": "O meu corpo viraria sol"
+      },
+      {
+        "tempo": 184.0,
+        "texto": "Minha mente viraria sol"
+      },
+      {
+        "tempo": 188.0,
+        "texto": "Mas só chove e chove"
+      },
+      {
+        "tempo": 193.0,
+        "texto": "Chove e chove, oh"
+      },
+      {
+        "tempo": 196.0,
+        "texto": "O meu corpo viraria sol"
+      },
+      {
+        "tempo": 200.0,
+        "texto": "Minha mente viraria sol"
+      },
+      {
+        "tempo": 204.0,
+        "texto": "Mas só chove e chove"
+      },
+      {
+        "tempo": 210.0,
+        "texto": "Chove e chove, oh"
+      }
+    ],
+    "audio_url": "/static/audio/Primeiros_Erros_-_Capital_Inicial___VERSAO_KARAOKE.mp3",
+    "acessos": 0
+  }
+]
